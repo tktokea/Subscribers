@@ -1,1 +1,1 @@
-ttmmtt
+hash_li = []
